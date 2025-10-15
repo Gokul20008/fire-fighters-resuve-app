@@ -1,0 +1,7 @@
+project_id = "qtltmjmyzzjmuldcftku"
+
+[functions.scan-url]
+verify_jwt = false
+
+[functions.send-sos-email]
+verify_jwt = true
